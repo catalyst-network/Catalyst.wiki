@@ -58,7 +58,7 @@ As a diligent reader of installation instructions, building the solution should 
 
 ## 6. Run the test suite
 
-To check all is good under the hood, you can run the test suite, and if we are diligent developers there should be no issues. If you're on linux you need to [Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Creating-a-Self-Signed-Certificate)
+To check all is good under the hood, you can run the test suite, and if we are diligent developers there should be no issues. If you're on linux you need to [Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Create-a-Self-Signed-Certificate)
 
 `dotnet test`
 
