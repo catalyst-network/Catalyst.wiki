@@ -1,5 +1,3 @@
-# Quick start guide
-
 This is a quick start guide for new and existing .Net developers
 
 ## 1. Install .Net
