@@ -31,7 +31,7 @@ The clone command is
 
 ## 3. Clone git sub-modules
 
-We utilize git sub-modules to for certain dependancies. You will need these to build the code base. To grab them.
+We utilize git sub-modules to for certain dependencies. You will need these to build the code base. To grab them.
 
 First navigate to the Catalyst.Node folder
 
@@ -65,7 +65,7 @@ As a diligent reader of installation instructions, building the solution should 
 
 ## 6. Run the test suite
 
-To check all is good under the hood, you can run the test suite, and if we are diligent developers there should be no issues.
+To check all is good under the hood, you can run the test suite, and if we are diligent developers there should be no issues. If you're on linux read this first -> https://github.com/catalyst-network/Catalyst.Node/wiki/Creating-a-Self-Signed-Certificate
 
 `dotnet test`
 
