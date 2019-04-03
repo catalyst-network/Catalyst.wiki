@@ -16,9 +16,7 @@ If you don't have .Net Core installed you can follow the instructions for your p
 ## 2. Clone the repository
 
 To clone the repository it is assumed you have git installed
-If not the following guide includes instructions for Linux/Windows/macOS
-
-https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+If not the follow the [git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) for Linux/Windows/macOS
 
 The clone command is
 
@@ -60,7 +58,7 @@ As a diligent reader of installation instructions, building the solution should 
 
 ## 6. Run the test suite
 
-To check all is good under the hood, you can run the test suite, and if we are diligent developers there should be no issues. If you're on linux read this first -> https://github.com/catalyst-network/Catalyst.Node/wiki/Creating-a-Self-Signed-Certificate
+To check all is good under the hood, you can run the test suite, and if we are diligent developers there should be no issues. If you're on linux you need to [Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Creating-a-Self-Signed-Certificate)
 
 `dotnet test`
 
