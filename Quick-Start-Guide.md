@@ -8,14 +8,9 @@ Catalyst.Node works with .Net Core v2.2. You'll need to have the .Net SDK instal
 
 If you don't have .Net Core installed you can follow the instructions for your platform bellow.
 
-Windows
-https://dotnet.microsoft.com/download?initial-os=windows
-
-Linux
-https://dotnet.microsoft.com/download?initial-os=linux
-
-macOS
-https://dotnet.microsoft.com/download?initial-os=macos
+- [Windows](https://dotnet.microsoft.com/download?initial-os=windows)
+- [Linux](https://dotnet.microsoft.com/download?initial-os=linux)
+- [macOS](https://dotnet.microsoft.com/download?initial-os=macos)
 
 
 ## 2. Clone the repository
