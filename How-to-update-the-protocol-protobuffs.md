@@ -1,3 +1,8 @@
+# This page is out of date, please refer to this guide for up to date information
+
+***
+[Publish a new Catalyst.Protocol nuget package](https://github.com/catalyst-network/protobuffs-protocol-sdk-csharp/wiki/Publish-a-new-Catalyst.Protocol-nuget-package)
+
 ## How to update the protocol-protobuffs
 The Catalyst.Node uses protobuffs for its wire message format. You can read why [here](https://github.com/catalyst-network/protocol-protobuffs#why-protobuffs)
 
