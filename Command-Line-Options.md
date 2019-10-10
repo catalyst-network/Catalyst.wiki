@@ -1,6 +1,3 @@
-# Command Line Options
-Catalyst CLI commands list (version 0.0.1).
-
 Command options are denoted inside < and > arguments are inside [ and ].
 
 |  Command  |  Parameters    | Description                                                                           |
