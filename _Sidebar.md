@@ -6,4 +6,5 @@
 * [Create a Self Signed Certificate](Create-a-Self-Signed-Certificate)
 * [Use the command line](Command-Line-Options)
 * [Updating the Protocol Protobuffs](How-to-update-the-protocol-protobuffs)
+* [Working with submodules](Working-with-submodules)
 
