@@ -7,4 +7,4 @@
 * [Use the command line](Command-Line-Options)
 * [Updating the Protocol Protobuffs](How-to-update-the-protocol-protobuffs)
 * [Working with submodules](Working-with-submodules)
-
+* [Performance considerations](Performance-considerations)
