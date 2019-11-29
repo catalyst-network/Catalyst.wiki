@@ -25,8 +25,8 @@ The best way to optimize is to profile first, come up with a scenario for the im
 There are some good sources for writing a well-performing code in dotnet
 
 1. Books:
-  1. [Pro .NET Memory Management](https://prodotnetmemory.com) by Konrad Kokosa
-  1. [Writing High-Performance .NET Code] by Ben Watson
+   1. [Pro .NET Memory Management](https://prodotnetmemory.com) by Konrad Kokosa
+   1. [Writing High-Performance .NET Code] by Ben Watson
 1. Blogs:
-  1. [Adam Sitnik](https://adamsitnik.com)
+   1. [Adam Sitnik](https://adamsitnik.com)
 
