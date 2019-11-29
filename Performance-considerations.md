@@ -14,7 +14,10 @@ This moves us to another point, spanification.
 
 ### Spanification
 
-Modern dotnet APIs, that care about performance no longer use `byte[]` or `ArraySegment<byte>`. Instead they use `Span<byte>` for synchronous flow or `Memory<byte>` for asynchronous flow. The first enables using stack-allocated memory or wrapping any other memory segment. The second allows using different kinds of pooling, either one built in dotnet that is based on `ArrayPool<>.Shared` or others, like the one used in Kestrel (slab-based)
+Modern dotnet APIs, that care about performance no longer use `byte[]` or `ArraySegment<byte>`. Instead they use `Span<byte>` for synchronous flow or `Memory<byte>` for asynchronous flow. The first enables using stack-allocated memory or wrapping any other memory segment. The second allows using different kinds of pooling, either one built in dotnet that is based on `ArrayPool<>.Shared` or others, like the one used in Kestrel (slab-based).
+
+**Warning** 
+> `Span<>` and `ReadOnlySpan<>` are by-ref types (`ref struct`), methods using them cannot be mocked easily using NSubstitute. NSubstitute is based on `Castle.Core` that captures parameters as `object[]`, which involves boxing operation. By-ref types cannot be boxed, so currently, the only way to mock methods with `by-ref` types in their signatures is to use a custom type that captures the payload.
 
 ## Benchmarking
 
