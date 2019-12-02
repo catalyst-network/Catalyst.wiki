@@ -16,8 +16,21 @@ This moves us to another point, spanification.
 
 Modern dotnet APIs, that care about performance no longer use `byte[]` or `ArraySegment<byte>`. Instead they use `Span<byte>` for synchronous flow or `Memory<byte>` for asynchronous flow. The first enables using stack-allocated memory or wrapping any other memory segment. The second allows using different kinds of pooling, either one built in dotnet that is based on `ArrayPool<>.Shared` or others, like the one used in Kestrel (slab-based).
 
-**Warning** 
-> `Span<>` and `ReadOnlySpan<>` are by-ref types (`ref struct`), methods using them cannot be mocked easily using NSubstitute. NSubstitute is based on `Castle.Core` that captures parameters as `object[]`, which involves boxing operation. By-ref types cannot be boxed, so currently, the only way to mock methods with `by-ref` types in their signatures is to use a custom type that captures the payload.
+`Span<>` and `ReadOnlySpan<>` are by-ref types (`ref struct`), methods using them cannot be mocked easily using NSubstitute. NSubstitute is based on `Castle.Core` that captures parameters as `object[]`, which involves boxing operation. This can be address by create an abstract class per interface (one per test solution) that delegates the span-based method to a method that accepts `byte[]`. Then, the class should be used for substituting purposes
+
+```csharp
+public abstract class FakeKeySigner : IKeySigner
+{
+    // span-based that cannot be substituted because of the by-ref semantics of span
+    ISignature IKeySigner.Sign(ReadOnlySpan<byte> data, SigningContext signingContext)
+    {
+        // just delegate to the byte[] method
+        return Sign(data.ToArray(), signingContext);
+    }
+    // method that can be substituted
+    public abstract ISignature Sign(byte[] data, SigningContext signingContext);
+}
+```
 
 ## Benchmarking
 
