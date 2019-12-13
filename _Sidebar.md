@@ -8,3 +8,6 @@
 * [Updating the Protocol Protobuffs](How-to-update-the-protocol-protobuffs)
 * [Working with submodules](Working-with-submodules)
 * [Performance considerations](Performance-considerations)
+
+## Other
+* [Third party libraries](Third-party-libraries)
