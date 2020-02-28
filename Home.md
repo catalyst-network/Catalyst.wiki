@@ -6,7 +6,7 @@ If you feel like we have missed something, something is not clear, or you would 
 
 Catalyst is a distributed ledger consisting of: 
 
-* KVM - 
+* KVM
 * Consensus
 * Peer-to-peer Network 
 * DFS 
