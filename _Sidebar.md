@@ -1,6 +1,7 @@
 # Overview
 * [Quick start guide](quick-start-guide)
 * [Why we don't use Enums](Why-we-don't-use-Enums)
+* [Configuring a Catalyst POA node](Configuring-a-Catalyst-POA-Node)
 
 ## How To
 * [Create a Self Signed Certificate](Create-a-Self-Signed-Certificate)
