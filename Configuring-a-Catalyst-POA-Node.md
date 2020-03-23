@@ -5,7 +5,8 @@
 #### Step 1:
 	Start the node and enter your node password, ipfs password, and cert password. Stop the node.
 #### Step 2:
-	Find and copy your public key for later use, it should show in the console output or in the Catalyst logs like the following:
+	Find and copy your public key for later use, it should show in the console output or in the 
+        Catalyst logs like the following:
 		***** using PublicKey: 3edzejbuvme3ed4wqr5pp23if7rguoy7yddlcy3whijywzvo7lfq *****
 #### Step 3:
 	Find your external ip address and copy it for later use: https://whatismyipaddress.com/
