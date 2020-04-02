@@ -7,24 +7,10 @@ Catalyst.Node works with .Net Core v3.0. You'll need to have the .Net SDK instal
 If you don't have .Net Core installed you can follow the instructions for your platform bellow.
 
 - [Windows](https://dotnet.microsoft.com/download?initial-os=windows)
-- [Linux](https://dotnet.microsoft.com/download?initial-os=linux)
-- [macOS](https://dotnet.microsoft.com/download?initial-os=macos)
 
 #### 2. Install the Rust Toolchain
 
 Catalyst.Core uses our native [Rust BulletProof library](https://github.com/catalyst-network/Cryptography.FFI.Rust). In order to be able to build the solution, you will need to ensure that the [Rust](https://www.rust-lang.org/) toolchain is correctly installed on you machine.
-
-##### Unix environments
-
-Download and install `msbuild prebuild tasks` from [Rust](https://www.rust-lang.org/). MsBuild will then compile the Bulletproof library when you try to build the project.
-
-Then, make sure you install Rust using the rustup tool:
-
-`curl https://sh.rustup.rs -sSf | sh`
-
-If `rustc --version` fails, restart your console to ensure changes to `PATH` have taken effect.
-
-Refer to the Rust cryptography library [repository](https://github.com/catalyst-network/Catalyst-rs) for docs. If you have issues with this part of the installation, please raise them there.
 
 ##### Windows environments
 If you have not done so before, download and install the Microsoft Visual C++ Build Tools 2019 from https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019. Alternatively, if you are using Visual Studio, you should be able to modify your existing installation to add this feature.
@@ -41,35 +27,22 @@ and then:
 
 `rustup default nightly`
 
-#### 3. Install Snappy for rocksdb (Unix systems only)
-Snappy must be installed for Linux and MacOS opperating sytems 
 
-For linux using:
-`sudo apt-get install libsnappy-dev`
-
-For MacOS install brew following: 
-`https://brew.sh/`
-
-Then: 
-
-`brew install snappy`
-
-
-#### 4. Create a self signed certificate (Linux only)
+#### 3. Create a self signed certificate (Linux only)
 
 If you're on Linux, you need to create a Self Signed Certificate the instructions for which are found here:
 
 [Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Create-a-Self-Signed-Certificate)
 
-#### 5. Install MongoDB
+#### 4. Install MongoDB
 Instructions to install MongoDB can be found [here](https://docs.mongodb.com/manual/administration/install-community/) for each operating system. 
 
-#### 6. Clone the repository
+#### 5. Clone the repository
 
 To clone the repository it is assumed you have Git installed.
-If you do not, then follow the [Git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) for Linux/Windows/macOS.
+If you do not, then follow the [Git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-> ##### Windows environment prerquisite -  Enable long paths
+> ##### Prerequisite -  Enable long paths
 > make sure that long paths are allowed in both windows and git
 > - for windows 
 >     follow the instructions at https://docs.microsoft.com/en-us/windows/win32/fileio/naming-a-file#enable-long-paths-in-windows-10-version-1607-and-later
@@ -92,7 +65,7 @@ Install the dependencies using the command:
 
 
 
-#### 7. Build the solution
+#### 6. Build the solution
 
 Navigate to the `src` folder:
 
@@ -104,7 +77,7 @@ In the `src` folder build the solution:
 
 `dotnet build Catalyst.sln`
 
-#### 8. Run the node 
+#### 7. Run the node 
 
 To run the node change to: 
 
