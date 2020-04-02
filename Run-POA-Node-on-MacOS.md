@@ -2,7 +2,7 @@
 
 #### 1. Install .Net
 
-Catalyst.Node works with .Net Core v3.0. You'll need to have the .Net SDK installed. 
+Catalyst.Node works with .Net Core v3.1. You'll need to have the .Net SDK installed. 
 
 If you don't have .Net Core installed you can follow the instructions below.
 
