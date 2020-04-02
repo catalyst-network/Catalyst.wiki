@@ -1,1 +1,1 @@
-#How to run a POA node on MacOS
+# How to run a POA node on MacOS
