@@ -1,6 +1,6 @@
 # How to run a POA node on Linux operating systems
 
-NOTE: 
+**NOTE**: 
 
 If at any point you have issues please check our FAQ which we will be constantly updating: [FAQ](https://github.com/catalyst-network/Catalyst/wiki/FAQ)
 
