@@ -1,5 +1,11 @@
 # How to run a POA node on MacOS
 
+NOTE: 
+
+If at any point you have issues please check our FAQ which we will be constantly updating: [FAQ](https://github.com/catalyst-network/Catalyst/wiki/FAQ)
+
+If the answers can not be found there then feel free to add a new issue to the repository here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be able to assist you. 
+
 #### 1. Install .Net
 
 Catalyst.Node works with .Net Core v3.1. You'll need to have the .Net SDK installed. 
