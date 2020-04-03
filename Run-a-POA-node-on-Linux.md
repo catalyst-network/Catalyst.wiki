@@ -24,11 +24,6 @@ If `rustc --version` fails, restart your console to ensure changes to `PATH` hav
 
 Refer to the Rust cryptography library [repository](https://github.com/catalyst-network/Catalyst-rs) for docs. If you have issues with this part of the installation, please raise them there.
 
-##### Windows environments
-If you have not done so before, download and install the Microsoft Visual C++ Build Tools 2019 from https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019. Alternatively, if you are using Visual Studio, you should be able to modify your existing installation to add this feature.
-
-Go to https://www.rust-lang.org/tools/install, then download and execute `rustup-init.exe`
-
 #### Then
 
 Nightly mode must now be installed and enabled by: 
