@@ -1,5 +1,7 @@
 # Overview
 
+* [Home](https://github.com/catalyst-network/Catalyst/wiki)
+* [FAQ](https://github.com/catalyst-network/Catalyst/wiki/FAQ)
 
 ## How To Run a POA node
 
