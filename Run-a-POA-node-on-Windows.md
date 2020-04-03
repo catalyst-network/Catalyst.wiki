@@ -1,8 +1,9 @@
 # How to run a POA node on Windows
 
-NOTE: 
+**NOTE**: 
 
 If at any point you have issues please check our FAQ which we will be constantly updating: [FAQ](https://github.com/catalyst-network/Catalyst/wiki/FAQ)
+
 If the answers can not be found there then feel free to add a new issue to the repository here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be able to assist you. 
 
 #### 1. Install .Net
