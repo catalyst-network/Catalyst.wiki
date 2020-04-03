@@ -28,16 +28,10 @@ and then:
 `rustup default nightly`
 
 
-#### 3. Create a self signed certificate (Linux only)
-
-If you're on Linux, you need to create a Self Signed Certificate the instructions for which are found here:
-
-[Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Create-a-Self-Signed-Certificate)
-
-#### 4. Install MongoDB
+#### 3. Install MongoDB
 Instructions to install MongoDB can be found [here](https://docs.mongodb.com/manual/administration/install-community/) for each operating system. 
 
-#### 5. Clone the repository
+#### 4. Clone the repository
 
 To clone the repository it is assumed you have Git installed.
 If you do not, then follow the [Git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
@@ -65,7 +59,7 @@ Install the dependencies using the command:
 
 
 
-#### 6. Build the solution
+#### 5. Build the solution
 
 Navigate to the `src` folder:
 
@@ -77,7 +71,7 @@ In the `src` folder build the solution:
 
 `dotnet build Catalyst.sln`
 
-#### 7. Run the node 
+#### 6. Run the node 
 
 To run the node change to: 
 
@@ -87,13 +81,25 @@ Then use the command
 
 `dotnet run`
 
-
+You must now move on to configurifng your node as described below. 
 
 ## Configuring a Catalyst POA node
 
 ### Currently on the POA network the catalyst peer ID and DFS peer ID are seperate. This will be changed soon however currently the node must be configured as follows: 
 
-1. Start the node and enter your node password, ipfs password, and cert password. Stop the node.
+
+
+1. If this is the first time that you have ran the node then you will be asked to create three passwords:
+
+- Node password 
+- IPFS Password 
+- Certificate Password 
+
+Create these passwords and keep them safe (there is no way to recover these passwords as they are only held locally on your machine). 
+
+Once these three passwords have been set you must stop the node running this is generally done by pressing:
+
+`Ctrl + c`
 
 2. Find and copy your public key for later use, it should show in the console output or in the  Catalyst logs like the following: 
 
