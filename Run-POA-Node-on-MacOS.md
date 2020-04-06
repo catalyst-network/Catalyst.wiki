@@ -105,8 +105,53 @@ Then use the command
 
 
 
-### Configuring the node
+## Configuring a Catalyst POA node
 
-Once the above steps have been completed the node must be manually configured following:
+### Currently on the POA network the catalyst peer ID and DFS peer ID are seperate. This will be changed soon however currently the node must be configured as follows: 
 
-[How to configure a Catalyst POA node](https://github.com/catalyst-network/Catalyst/wiki/Configuring-a-Catalyst-POA-Node)
+
+
+1. If this is the first time that you have ran the node then you will be asked to create three passwords:
+
+- Node password 
+- IPFS Password 
+- Certificate Password 
+
+Create these passwords and keep them safe (there is no way to recover these passwords as they are only held locally on your machine). 
+
+Once these three passwords have been set you must stop the node running this is generally done by pressing:
+
+`Ctrl + c`
+
+2. Find and copy your public key for later use, it should show in the console output or in the  Catalyst logs like the following: 
+
+`using PublicKey: 3edzejbuvme3ed4wqr5pp23if7rguoy7yddlcy3whijywzvo7lfq`
+
+3. Find your external ip address and copy it for later use: [Whats My IP Address](https://whatismyipaddress.com/)
+
+4. Go to your home profile directory:
+
+`WINDOWS(cd %userprofile%/.catalyst)`
+or 
+`LINUX / MacOS(cd ~/.catalyst)`
+
+5. Edit `devnet.json` and replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP address found using the command `ipcconfig` on Windows and `ifconfig` on Unix (MacOS / Linux) using IPV4. Then replace the Peer `PublicIpAddress` with your external ip address from Step 3 and replace the public key with your public key from Step 2.
+
+6. Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT. To port forward you will have to log into your router with administrator passwords found generally on the router.
+
+Some common default IP addresses for router login are:
+
+- BT - `192.168.1.254`
+- TalkTalk - `192.168.1.1`
+- EE - `192.168.1.1`
+- Virgin - `192.168.0.1`
+- Sky - `192.168.0.1`
+
+We have created a guide for the process for BT initially and to update with more examples however this process varies from router to router, some will not require log in and prot forwarding can be performed via an app e.g. Google Nest. However, the process remains generally the same. The guide can be found here:
+
+[BT Home Hub Port Forwarding]()
+
+ The port forwards that will need to be set up are as follows : 42076(udp) 42066(tcp) 4001(tcp) / API: 5005(tcp). Here is a guide on how to port forward [Port Forward](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide/).
+
+7. If not currently in 'Catalyst.Node.POA.CE' move to this directory. Re-run your node, enter your credentials again and the node should now be running.
+
