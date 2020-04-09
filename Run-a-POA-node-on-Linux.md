@@ -146,7 +146,7 @@ Some common default IP addresses for router login are:
 - Virgin - `192.168.0.1`
 - Sky - `192.168.0.1`
 
-We have created a guide for the process for BT initially and to update with more examples however this process varies from router to router, some will not require log in and prot forwarding can be performed via an app e.g. Google Nest. However, the process remains generally the same. The guide can be found here:
+We have created a guide for the process for BT initially and to update with more examples however this process varies from router to router, some will not require log in and port forwarding can be performed via an app e.g. Google Nest. However, the process remains generally the same. The guide can be found here:
 
 [BT Home Hub Port Forwarding]()
 
