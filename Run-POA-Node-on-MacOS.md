@@ -122,11 +122,13 @@ Navigate back to the Catalyst repository using:
 
 Or if you cloned the catalyst to a different file path use that. 
 
-#### 2. If this is the first time that you have ran the node then you will be asked to create three passwords:
-
 Restart the node using: 
 
 `dotnet run --reset`
+
+
+#### 2. If this is the first time that you have ran the node then you will be asked to create three passwords:
+
 
 - Node password 
 - IPFS Password 
