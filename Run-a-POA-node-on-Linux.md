@@ -155,7 +155,9 @@ Once these three passwords have been set you must stop the node running this is 
 
  `cd ~/.catalyst`
 
-#### 6. Edit `devnet.json` and replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP address found using the command `ipcconfig` on Windows and `ifconfig` on Unix (MacOS / Linux) using IPV4. Then replace the Peer `PublicIpAddress` with your external ip address from Step 3 and replace the public key with your public key from Step 2.
+#### 6. Edit `devnet.json`  
+
+Replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP address found using the command `ipcconfig` on Windows and `ifconfig` on Unix (MacOS / Linux) using IPV4. Then replace the Peer `PublicIpAddress` with your external ip address from Step 3 and replace the public key with your public key from Step 2.
 
 #### 7. Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT. To port forward you will have to log into your router with administrator passwords found generally on the router.
 
