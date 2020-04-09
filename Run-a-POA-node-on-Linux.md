@@ -108,9 +108,31 @@ Then use the command
 
 ### Currently on the POA network the catalyst peer ID and DFS peer ID are seperate. This will be changed soon however currently the node must be configured as follows: 
 
+#### 1. Create a self signed certificate
+
+Firstly you must stop the node running in the terminal, this is done by using `ctrl + c`
+
+Then you must move to the .catalyst folder which has now been created and contains the information about your specific node using: 
+
+`(cd ~/.catalyst)`
+
+You must now create a Self Signed Certificate the instructions for which are found here:
+
+[Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Create-a-Self-Signed-Certificate)
+
+Navigate back to the Catalyst repository using: 
+
+`cd ~/Catalyst/src/Catalyst.Node.POA.CE`
+
+Or if you cloned the catalyst to a different file path use that. 
+
+Restart the node using: 
+
+`dotnet run --reset`
 
 
-1. If this is the first time that you have ran the node then you will be asked to create three passwords:
+#### 2. If this is the first time that you have ran the node then you will be asked to create three passwords:
+
 
 - Node password 
 - IPFS Password 
@@ -122,21 +144,20 @@ Once these three passwords have been set you must stop the node running this is 
 
 `Ctrl + c`
 
-2. Find and copy your public key for later use, it should show in the console output or in the  Catalyst logs like the following: 
+#### 3. Find and copy your public key for later use, it should show in the console output or in the  Catalyst logs like the following: 
 
 `using PublicKey: 3edzejbuvme3ed4wqr5pp23if7rguoy7yddlcy3whijywzvo7lfq`
 
-3. Find your external ip address and copy it for later use: [Whats My IP Address](https://whatismyipaddress.com/)
+#### 4. Find your external ip address and copy it for later use: [Whats My IP Address](https://whatismyipaddress.com/)
 
-4. Go to your home profile directory:
+#### 5. Go to your home profile directory:
 
-`WINDOWS(cd %userprofile%/.catalyst)`
-or 
-`LINUX / MacOS(cd ~/.catalyst)`
 
-5. Edit `devnet.json` and replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP address found using the command `ipcconfig` on Windows and `ifconfig` on Unix (MacOS / Linux) using IPV4. Then replace the Peer `PublicIpAddress` with your external ip address from Step 3 and replace the public key with your public key from Step 2.
+ `cd ~/.catalyst`
 
-6. Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT. To port forward you will have to log into your router with administrator passwords found generally on the router.
+#### 6. Edit `devnet.json` and replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP address found using the command `ipcconfig` on Windows and `ifconfig` on Unix (MacOS / Linux) using IPV4. Then replace the Peer `PublicIpAddress` with your external ip address from Step 3 and replace the public key with your public key from Step 2.
+
+#### 7. Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT. To port forward you will have to log into your router with administrator passwords found generally on the router.
 
 Some common default IP addresses for router login are:
 
@@ -152,4 +173,5 @@ We have created a guide for the process for BT initially and to update with more
 
  The port forwards that will need to be set up are as follows : 42076(udp) 42066(tcp) 4001(tcp) / API: 5005(tcp). Here is a guide on how to port forward [Port Forward](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide/).
 
-7. If not currently in 'Catalyst.Node.POA.CE' move to this directory. Re-run your node, enter your credentials again and the node should now be running.
+#### 8. If not currently in 'Catalyst.Node.POA.CE' move to this directory. Re-run your node, enter your credentials again and the node should now be running.
+
