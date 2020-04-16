@@ -12,7 +12,7 @@ Catalyst.Node works with .Net Core v3.0. You'll need to have the .Net SDK instal
 
 If you don't have .Net Core installed you can follow the instructions for your platform bellow.
 
-- [Windows](https://dotnet.microsoft.com/download?initial-os=windows)
+- [Windows](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.201-windows-x64-installer)
 
 #### 2. Install the Rust Toolchain
 
