@@ -28,11 +28,11 @@ This link should automatically download the SDK needed. If it does not please cl
 
 This can generally be done by double clicking the software on the bottom bar which should look like:
 
-[link img-2]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-2.png)
 
 Running this software should bring up a screen like: 
 
-[link img-3] 
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-3.png)
 
 Proceed through the steps indicated in the the software installation. The installation may at points ask for permission to allow the app to make changes to your computer, if this happens select the yes option. Once the installation is complete select the close option.
 
@@ -44,17 +44,17 @@ Firstly we must install the C++ build tools for Visual Studion. To do this click
 
 Then you must select the option displayed below. 
 
-[link img-4] 
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-4.png)
 
 [Rust Download for Windows](https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
 
 This should automatically begin the download of rust. If this does not work use this link: 
 
-[link img-5]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-5.png)
 
 Once the installer is downloaded run it by opening the downloaded installer. When run several options should be availiable for the instalation. We must select the higlighted option in the below image. 
 
-[link img-6]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-6.png)
 
 After this option is checked press install. This installation may take a while. Once it is complete you will be required to restart your PC.  
 
@@ -64,19 +64,19 @@ The download for Rust can be found at the link:
 
 Then select the `Download Rustup-init.exe (64-bit)` as seen in the below image. 
 
-[link img-7]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-7.png)
 
 Once the download has completed run the downloaded installation package. This will open your command prompt. This will ask you whether you wish to proceed, continue by typing `y` and then `enter`. 
 
-[link img-8]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-8.png)
 
 The instalation will then ask what kind of install you wish to perform, select option 1 by typing `1` and then enter.
 
-[link img-9]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-9.png)
 
 Once the download is complete the command prompt will look as below, press `enter` to complete the install. 
 
-[link img-10]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-10.png)
 
 ### Step 1C: Installing MongoDB
 
@@ -90,23 +90,23 @@ If that does not work use the link:
 
 Select Windows under the operating system tab and MSI under the package. 
 
-[link img-11]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-11.png)
 
 Then open the installer which should open a window that looks like this: 
 
-[link img-12]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-12.png)
 
 Follow the links pressing next and accept the End-User License agreement. You will then be asked what kind of download you would like, select complete. 
 
-[link img-13]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-13.png)
 
 The installer will ask about Service configuration, leave as default as seen in the below image. 
 
-[link img-14]
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-14.png)
 
 At the next step the installer will ask if you wish to install MongoDB compass, check the box that says `Install MongoDB Compass` as seen in the below image and click next. 
 
-[link img-15] 
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-15.png) 
 
 On the final box select install, at this point the app may request permissions you must allow these to complete the download. This download may take a while. 
 
