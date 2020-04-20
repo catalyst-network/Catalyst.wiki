@@ -24,7 +24,7 @@ Firstly however we must explain some of the tool we will be using to install the
 
 This link should automatically download the SDK needed. If it does not please click the link in the below photo. 
 
-[link img-1] 
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-1.png)
 
 This can generally be done by double clicking the software on the bottom bar which should look like:
 
