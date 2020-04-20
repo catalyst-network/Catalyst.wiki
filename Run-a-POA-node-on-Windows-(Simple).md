@@ -76,4 +76,38 @@ The instalation will then ask what kind of install you wish to perform, select o
 
 Once the download is complete the command prompt will look as below, press `enter` to complete the install. 
 
+[link img-10]
+
 ### Step 1C: Installing MongoDB
+
+Use the following link to gownload the MongoDB installer: 
+
+[MongoDB Community Installer](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-2012plus-4.2.5-signed.msi) 
+
+If that does not work use the link: 
+
+[MongoDB Download Center](https://www.mongodb.com/download-center/community?tck=docs_server)
+
+Select Windows under the operating system tab and MSI under the package. 
+
+[link img-11]
+
+Then open the installer which should open a window that looks like this: 
+
+[link img-12]
+
+Follow the links pressing next and accept the End-User License agreement. You will then be asked what kind of download you would like, select complete. 
+
+[link img-13]
+
+The installer will ask about Service configuration, leave as default as seen in the below image. 
+
+[link img-14]
+
+At the next step the installer will ask if you wish to install MongoDB compass, check the box that says `Install MongoDB Compass` as seen in the below image and click next. 
+
+[link img-15] 
+
+On the final box select install, at this point the app may request permissions you must allow these to complete the download. This download may take a while. 
+
+### 2. 
