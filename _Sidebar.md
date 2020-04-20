@@ -6,6 +6,7 @@
 ## How To Run a POA node
 
 * [Run a POA node on Windows](Run-a-POA-node-on-Windows)
+* [Run a POA node on Windows (Simple)](Run-a-POA-node-on-Windows-(Simple))
 * [Run a POA node on MacOS](Run-POA-Node-on-MacOS)
 * [Run a POA node on Linux](Run-a-POA-node-on-Linux)
 * [Configuring a Catalyst POA node](Configuring-a-Catalyst-POA-Node)
