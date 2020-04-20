@@ -24,34 +24,56 @@ Firstly however we must explain some of the tool we will be using to install the
 
 This link should automatically download the SDK needed. If it does not please click the link in the below photo. 
 
-[ADD PHOTO OF SDK LANDING PAGE - link img-1] 
+[link img-1] 
 
 This can generally be done by double clicking the software on the bottom bar which should look like:
 
-[Add photo of .net download - link img-2]
+[link img-2]
 
 Running this software should bring up a screen like: 
 
-[ADD PHOTO OF START SCREEN FOR DOTNET - link img-3] 
+[link img-3] 
 
 Proceed through the steps indicated in the the software installation. The installation may at points ask for permission to allow the app to make changes to your computer, if this happens select the yes option. Once the installation is complete select the close option.
 
 ### Step 1B: Installing Rust
 
-The download for Rust can be found at the link: 
-
 Firstly we must install the C++ build tools for Visual Studion. To do this click on the link: 
 
 [Build tools for visual studio](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019) 
 
-[Rust Download for Windows)(https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
+Then you must select the option displayed below. 
+
+[link img-4] 
+
+[Rust Download for Windows](https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
 
 This should automatically begin the download of rust. If this does not work use this link: 
 
+[link img-5]
+
+Once the installer is downloaded run it by opening the downloaded installer. When run several options should be availiable for the instalation. We must select the higlighted option in the below image. 
+
+[link img-6]
+
+After this option is checked press install. This installation may take a while. Once it is complete you will be required to restart your PC.  
+
+The download for Rust can be found at the link: 
+
 [Install Rust](https://www.rust-lang.org/tools/install)
 
-Then select the `Download Rustup-init.exe (64-bit)`
+Then select the `Download Rustup-init.exe (64-bit)` as seen in the below image. 
 
-Once the download has completed run the downloaded installation package. This will open your command prompt. 
+[link img-7]
+
+Once the download has completed run the downloaded installation package. This will open your command prompt. This will ask you whether you wish to proceed, continue by typing `y` and then `enter`. 
+
+[link img-8]
+
+The instalation will then ask what kind of install you wish to perform, select option 1 by typing `1` and then enter.
+
+[link img-9]
+
+Once the download is complete the command prompt will look as below, press `enter` to complete the install. 
 
 ### Step 1C: Installing MongoDB
