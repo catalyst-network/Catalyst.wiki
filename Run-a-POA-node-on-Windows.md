@@ -1,8 +1,6 @@
 # How to run a POA node on Windows
 
-## If you are not confident in setting up a node on Catalyst / require a more in depth guide this an be found here:
-
-[Run a POA node on Windows (Simple)]()
+## If you are not confident in setting up a node on Catalyst / require a more in depth guide this an be found here: [Run a POA node on Windows (Simple)]()
 
 **NOTE**: 
 
