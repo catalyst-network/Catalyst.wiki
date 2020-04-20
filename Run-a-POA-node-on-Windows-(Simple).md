@@ -110,4 +110,12 @@ At the next step the installer will ask if you wish to install MongoDB compass, 
 
 On the final box select install, at this point the app may request permissions you must allow these to complete the download. This download may take a while. 
 
-### 2. 
+### Step 1D: Installing Git
+
+### Step 2: Checking and updating installations. 
+
+### Step 3: Cloning the Catalyst Repository 
+
+### Step 4: Update the Repository Sub-Modules
+
+### Step 5: Build the 
