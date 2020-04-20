@@ -126,7 +126,7 @@ Run the installer once the download is complete to bring up a window like below.
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-18.png) 
 
-Follow the steps clicking next leaving the install as default settings like below
+Use the settings in the following images (most are default settings):
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-19.png) 
 
@@ -146,7 +146,7 @@ Follow the steps clicking next leaving the install as default settings like belo
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-27.png) 
 
-
+Git is now installed on your PC
 
 ### Step 2: Checking and updating installations. 
 
