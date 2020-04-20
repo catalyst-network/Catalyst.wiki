@@ -16,6 +16,8 @@ We will go through these in turn.
 
 Firstly however we must explain some of the tool we will be using to install the pieces of software. The main componants of all three software will be installed like any other software. However some elements will be added 
 
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-16.png) 
+
 ### Step 1A: Installing .Net
 
 .Net is installed through the link:
@@ -112,10 +114,52 @@ On the final box select install, at this point the app may request permissions y
 
 ### Step 1D: Installing Git
 
+Start by downloading the git installer using the following link:
+
+[git Installer](https://git-scm.com/download/win)
+
+The download should automatically start if it does not click the link in the image below. 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-17.png) 
+
+Run the installer once the download is complete to bring up a window like below. 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-18.png) 
+
+Follow the steps clicking next leaving the install as default settings like below
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-19.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-20.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-21.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-22.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-23.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-24.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-25.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-26.png) 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-27.png) 
+
+
+
 ### Step 2: Checking and updating installations. 
 
 ### Step 3: Cloning the Catalyst Repository 
 
 ### Step 4: Update the Repository Sub-Modules
+ 
+### Step 5: Build the Catalyst solution 
 
-### Step 5: Build the 
+### Step 6: Set Node Passwords 
+
+### Step 7: Set up Peer ID
+
+### Step 8: Port Forwarding 
+
+### Step 9: Running the Node 
