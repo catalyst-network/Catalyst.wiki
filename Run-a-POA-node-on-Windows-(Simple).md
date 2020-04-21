@@ -14,9 +14,15 @@ To begin this process there are three pieces of software that must be installed 
 
 We will go through these in turn.
 
-Firstly however we must explain some of the tool we will be using to install the pieces of software. The main componants of all three software will be installed like any other software. However some elements will be added 
+Firstly however we must explain some of the tool we will be using to install the pieces of software. The main componants of all three software will be installed like any other software. 
+
+Some elements of this guide will require the use of the Command Prompt, this come pre-installed on all Windows distributions. You can find command prompt by using the search bar generally found at the bottom of your screen. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-16.png) 
+
+Once opened the window should look like this:
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-28.png) 
 
 ### Step 1A: Installing .Net
 
@@ -149,6 +155,19 @@ Use the settings in the following images (most are default settings):
 Git is now installed on your PC
 
 ### Step 2: Checking and updating installations. 
+
+We must now change some of the settings manually within the applications that we have installed. Furthermore, we'll show steps on how to check that the software has been installed correctly. 
+
+All of this step will take place using the command prompt, getting access to this is described at the top of the page. 
+
+Firstly we wish to update the settings for Rust that we installed earlier this requires two commands, the first is: 
+
+`rustup toolchain install nightly`
+
+Then click enter, then use: 
+
+`rustup default nightly`
+
 
 ### Step 3: Cloning the Catalyst Repository 
 
