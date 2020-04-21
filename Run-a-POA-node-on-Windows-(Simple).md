@@ -200,10 +200,29 @@ Catalyst relies on some external submodules that are built into the project, the
 
 ### Step 5: Build the Catalyst solution 
 
+We can now move into src file in the Catalyst repository, this is where the source code for the project is held. We do this by using `cd src` on the Command Prompt. Now we can build the solution, this is done by running the command `dotnet build Catalyst.sln`. The final lines of the output should look like:
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-32.png) 
+
 ### Step 6: Set Node Passwords 
 
-### Step 7: Set up Peer ID
+Now we can run the node for the first time. During this process we must set 3 passwords for the node:
 
-### Step 8: Port Forwarding 
+* Node Password 
+* IPFS Password 
+* SSL Certificate Password
 
-### Step 9: Running the Node 
+First we must change directory again, this time using `cd Catalyst.Node.POA.CE` from the command prompt. Then we use the command `dotnet run`. We will fist be asked to create the node password as below. 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-33.png) 
+
+Enter your desired password and press enter. The console will then ask for you to provide your IPFS password. 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-34.png) 
+
+Once again enter your desired password and press enter. Finally it will ask you to type in a password for your certificate.
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-35.png) 
+
+Type in the password you want to set it too and press enter. 
+
