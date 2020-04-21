@@ -226,3 +226,4 @@ Once again enter your desired password and press enter. Finally it will ask you 
 
 Type in the password you want to set it too and press enter. 
 
+The node will now begin to run, however we want to stop it. This is done by pressing `ctrl + c`
