@@ -227,3 +227,75 @@ Once again enter your desired password and press enter. Finally it will ask you 
 Type in the password you want to set it too and press enter. 
 
 The node will now begin to run, however we want to stop it. This is done by pressing `ctrl + c`
+
+### Step 7: Setup Peer ID
+
+Now that the node is no longer running we must set up the node with an identity so it can be communicated with by other nodes. 
+
+For this we will require three elements these are: 
+
+* Public Key 
+* Internal IP Address 
+* External IP Address 
+
+#### Step 7A: Finding the Public Key
+
+To find the Public Key we must access the .catalyst folder that is created when we run a node for the first time. On Windows generally the file path that it is stored in is `C:\Users\YourUserNameHere\.catalyst `. 
+
+Once within this folder, we must retrieve the log file from the first time we ran the node. This file is indicated below. 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-36.png) 
+
+On your computer the numbers at the end of the filename may be different. Open this file in notepad, then we want to search the file (`crtl +f` for the phrase `using PublicKey` and it should come back with something similar to. 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-37.png) 
+
+Copy the public key somewhere safe. 
+
+Note: You do not need the *, only the letters and numbers with no space before or after. 
+
+#### Step 7B: Finding the internal IP Address
+
+The internal IP address can be found using the `ipconfig` command. This will return your IP Address settings. Make note of the entry under IPv4 Address.
+
+#### Step 7C: Finding the external IP Address
+
+Your external IP address can be found through the website found here [External IP Address Finder](https://www.whatismyip.com/what-is-my-public-ip-address/), make note of the IPv4 Address given. 
+
+#### Step 7D: Editing the Devnet.json file
+
+Within the .catalyst folder we were in to find the Public Key from step 7A is a file called devnet.json. (or just devnet). Open this file in notepad and it will look like this.
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-38.png)
+
+You will need to replace several elements with your details from steps 7 A, B and C. 
+
+The element that says `"PublicKey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"` should replace the aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa with the Public Key from 7A. 
+
+The element that says `"BindAddress": "127.0.0.1"` should replace the 127.0.0.1 with your internal IP address. This field is in two places, both must be changed
+
+The element that says `"PublicIpAddress": "127.0.0.1"` should replace the 127.0.0.1 with your external IP address. 
+
+Always keep the input values within the quotation marks (" ").
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-39.png)
+
+Save the file and exit. 
+
+
+### Step 8: Port-Forwarding
+
+Unfortunately port forwarding varies from router to router so it is not possible to give a definitive guide on how to do this. Generally most routers will have online guides on how to do this. There are three ports that we wish to forward these are:
+
+* 42076(udp)
+* 42066(tcp)
+* 4001(tcp)
+* 5005(tcp)
+
+The link below contains a large list of routers and guides on how to port forward on then. 
+
+[Port Forwarding Guides](https://portforward.com/router.htm)
+
+Many routers will require you to log into the router using the admin password sometimes found on the back of the router. 
+
+### Step 9: Run the Node
