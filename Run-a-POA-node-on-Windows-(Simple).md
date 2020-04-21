@@ -168,11 +168,36 @@ Then click enter, then use:
 
 `rustup default nightly`
 
+This will update the rust settings. We can now check that we have installed everything correctly. We run each of the following commands in turn.
+
+* Git - `git --version`
+* Rust - `rust --version`
+* .Net - `dotnet --version`
+
+This will give us an input that looks like: 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-29.png) 
+
+If your output looks like this then the software is installed correctly. 
 
 ### Step 3: Cloning the Catalyst Repository 
 
+We can now clone the repository that contains the Catalyst project, this is done using the command `git clone https://github.com/catalyst-network/Catalyst.git` in the command prompt. 
+
+The output should look like: 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-30.png) 
+
+This means that the repository has been downloaded successfully
+
 ### Step 4: Update the Repository Sub-Modules
+
+We can now enter the Catalyst repository, this is done with the command `cd Catalyst`
+
+Catalyst relies on some external submodules that are built into the project, these must be updated and downloaded also, this is done using the command `git submodule update --init --recursive --force`. The output of which should look like. 
  
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-31.png) 
+
 ### Step 5: Build the Catalyst solution 
 
 ### Step 6: Set Node Passwords 
