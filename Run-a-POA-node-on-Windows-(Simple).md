@@ -1,4 +1,4 @@
-# Running a POA node on Catalyst in Depth Guide
+# In Depth Guide to running a POA node on Catalyst
 
 This is a simplified and visually explained guide for running a node. If you feel confident with installing software and running commands through command prompt please find the the general guide here:
 
@@ -287,17 +287,17 @@ Your external IP address can be found through the website found here [External I
 
 #### Step 7D: Editing the Devnet.json file
 
-Within the .catalyst folder we were in to find the Public Key from step 7A is a file called devnet.json. (or just devnet). Open this file in notepad and it will look like this.
+Within the .catalyst folder from step 7A is a file called devnet.json. (or just devnet). Open this file in Notepad or a similar text application. It will look like this:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-38.png)
 
 You will need to replace several elements with your details from steps 7 A, B and C. 
 
-The element that says `"PublicKey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"` should replace the aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa with the Public Key from 7A. 
+Where you see the text `"PublicKey": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"`, you should replace the `aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa` with your Public Key from 7A. 
 
-The element that says `"BindAddress": "127.0.0.1"` should replace the 127.0.0.1 with your internal IP address. This field is in two places, both must be changed
+For the text `"BindAddress": "127.0.0.1"`, you should replace the `127.0.0.1` with your internal IP address. This field is in two places, both must be changed.
 
-The element that says `"PublicIpAddress": "127.0.0.1"` should replace the 127.0.0.1 with your external IP address. 
+For the text `"PublicIpAddress": "127.0.0.1"`, you should replace the `127.0.0.1` with your external IP address. 
 
 Always keep the input values within the quotation marks (" ").
 
@@ -308,7 +308,7 @@ Save the file and exit.
 
 ### Step 8: Port-Forwarding
 
-Unfortunately port forwarding varies from router to router so it is not possible to give a definitive guide on how to do this. Generally most routers will have online guides on how to do this. There are three ports that we wish to forward these are:
+Unfortunately port forwarding varies from router to router so it is not possible to give a definitive guide on how to do this. Generally most routers will have online guides on how to do this. There are four ports that we wish to forward, these are:
 
 * 42076(udp)
 * 42066(tcp)
@@ -323,26 +323,34 @@ Many routers will require you to log into the router using the admin password so
 
 ### Step 9: Run the Node
 
-To run the node we must use the command prompt to go into the Catalyst.Node.POA.CE file and run the node again. If your Command prompt is still open from earlier and this is the file that you are in simply use `dotnet run --reset`. Otherwise open a new Command Prompt window and use the command, `cd Catalyst/src/Catalyst.Node.POA.CE` and then use `dotnet run --reset`. 
+To run the node we must use the Command Prompt to go into the Catalyst.Node.POA.CE folder and run the node again. If your Command prompt is still open from earlier and this is the folder that you are in simply use the following command:
 
-The Node will begin running. To check that the node is running correctly there are three ways to determine this. Firstly go to `C:\Users\YourUserNameHere\.catalyst\DFS\blocks `,  in this folder you should see files being added this is ledger being downloaded. 
+`dotnet run --reset` 
+
+Otherwise open a new Command Prompt window and use the command:
+
+`cd Catalyst/src/Catalyst.Node.POA.CE` and then use `dotnet run --reset` 
+
+The Node will begin running. 
+
+There are three ways to check that the node is running correctly. Firstly go to `C:\Users\YourUserNameHere\.catalyst\DFS\blocks `. In this folder you should see new files being. this is ledger being downloaded. 
 
 Secondly go to:
 
 [Catalyst Block Explorer](http://catalystexplorer.z33.web.core.windows.net/?network=local) 
 
-Click Network
+Click Network:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-40.png)
 
-and you should see your node syncing. 
+You should be able to see your node syncing. 
 
 The final way to confirm that your node is connected and probably the easiest is by going to the Catalyst Node Dashboard found here: 
 
 [Catalyst Node Dashboard](http://catalystexplorer.z33.web.core.windows.net/dashboard/#/)
 
-And using the public key you made note of in step 7A you should be able to see your node as online 
+You can identify your node using the public key that you made a note of in step 7A. You should see on this dashboard that your node is online! 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-41.png)
 
-If you have any issues with any of these steps contact us by making an issue here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be able to assist you. 
+If you have any issues with any of these steps please contact us by making an issue here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be very happy to assist you. 
