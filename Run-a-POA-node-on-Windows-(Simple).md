@@ -20,7 +20,7 @@ To begin this process there are three pieces of software that must be installed 
 
 We will go through these in turn.
 
-Firstly however we must explain some of the tool we will be using to install the pieces of software. The main componants of all three software will be installed like any other software. 
+Firstly however we must explain some of the tools we will be using to install the pieces of software. The main components of all three software will be installed like any other software. 
 
 Some elements of this guide will require the use of the Command Prompt, this come pre-installed on all Windows distributions. You can find command prompt by using the search bar generally found at the bottom of your screen. 
 
@@ -52,7 +52,7 @@ Proceed through the steps indicated in the the software installation. The instal
 
 ### Step 1B: Installing Rust
 
-Firstly we must install the C++ build tools for Visual Studion. To do this click on the link: 
+Firstly we must install the C++ build tools for Visual Studio. To do this click on the link: 
 
 [Build tools for visual studio](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019) 
 
@@ -66,7 +66,7 @@ This should automatically begin the download of rust. If this does not work use 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-5.png)
 
-Once the installer is downloaded run it by opening the downloaded installer. When run several options should be availiable for the instalation. We must select the higlighted option in the below image. 
+Once the installer is downloaded run it by opening the downloaded installer. When run several options should be available for the installation. We must select the highlighted option in the below image. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-6.png)
 
@@ -84,7 +84,7 @@ Once the download has completed run the downloaded installation package. This wi
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-8.png)
 
-The instalation will then ask what kind of install you wish to perform, select option 1 by typing `1` and then enter.
+The installation will then ask what kind of install you wish to perform, select option 1 by typing `1` and then enter.
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-9.png)
 
@@ -94,7 +94,7 @@ Once the download is complete the command prompt will look as below, press `ente
 
 ### Step 1C: Installing MongoDB
 
-Use the following link to gownload the MongoDB installer: 
+Use the following link to download the MongoDB installer: 
 
 [MongoDB Community Installer](https://fastdl.mongodb.org/win32/mongodb-win32-x86_64-2012plus-4.2.5-signed.msi) 
 
