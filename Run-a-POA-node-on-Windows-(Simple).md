@@ -4,6 +4,12 @@ This is a simplified and visually explained guide for running a node. If you fee
 
 [Run a POA node on Windows](https://github.com/catalyst-network/Catalyst/wiki/Run-a-POA-node-on-Windows)
 
+**NOTE**: 
+
+If at any point you have issues please check our FAQ which we will be constantly updating: [FAQ](https://github.com/catalyst-network/Catalyst/wiki/FAQ)
+
+If the answers can not be found there then feel free to add a new issue to the repository here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be able to assist you. 
+
 ## Step 1: Software installation. 
 
 To begin this process there are three pieces of software that must be installed these are:
@@ -299,3 +305,27 @@ The link below contains a large list of routers and guides on how to port forwar
 Many routers will require you to log into the router using the admin password sometimes found on the back of the router. 
 
 ### Step 9: Run the Node
+
+To run the node we must use the command prompt to go into the Catalyst.Node.POA.CE file and run the node again. If your Command prompt is still open from earlier and this is the file that you are in simply use `dotnet run --reset`. Otherwise open a new Command Prompt window and use the command, `cd Catalyst/src/Catalyst.Node.POA.CE` and then use `dotnet run --reset`. 
+
+The Node will begin running. To check that the node is running correctly there are three ways to determine this. Firstly go to `C:\Users\YourUserNameHere\.catalyst\DFS\blocks `,  in this folder you should see files being added this is ledger being downloaded. 
+
+Secondly go to:
+
+[Catalyst Block Explorer](http://catalystexplorer.z33.web.core.windows.net/?network=local) 
+
+Click Network
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-40.png)
+
+and you should see your node syncing. 
+
+The final way to confirm that your node is connected and probably the easiest is by going to the Catalyst Node Dashboard found here: 
+
+[Catalyst Node Dashboard](http://catalystexplorer.z33.web.core.windows.net/dashboard/#/)
+
+And using the public key you made note of in step 7A you should be able to see your node as online 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-41.png)
+
+If you have any issues with any of these steps contact us by making an issue here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be able to assist you. 
