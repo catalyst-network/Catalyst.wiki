@@ -30,21 +30,21 @@ Once opened, the window should look like this:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-28.png) 
 
-### Step 1A: Installing .Net
+### Step 1A: Installing .Net SDK
 
 .Net is installed via the link:
 
 [.Net Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.201-windows-x64-installer).
 
-Clicking this link should automatically download the SDK needed. If it does not please click the link as shown in the below photo. 
+Clicking this link should automatically download the SDK needed. If it does not, please click the link as shown in the below photo. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-1.png)
 
-This can generally be done by double clicking the software on the bottom bar which should look like:
+The .Net SDK can then be installed by double clicking its download icon on the bottom bar:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-2.png)
 
-Running this software should bring up a screen like: 
+CLicking this should bring up an installation screen: 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-3.png)
 
@@ -62,11 +62,11 @@ Then you must select the option displayed below.
 
 [Rust Download for Windows](https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
 
-This should automatically begin the download of rust. If this does not work use this link: 
+This should automatically begin the download of rust. If this does not work, use the link shown here: 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-5.png)
 
-Once the installer is downloaded run it by opening the downloaded installer. When run several options should be available for the installation. We must select the highlighted option in the below image. 
+Run the installer once it has downloaded. Several options should be available for the installation. We must select the highlighted option in the below image. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-6.png)
 
