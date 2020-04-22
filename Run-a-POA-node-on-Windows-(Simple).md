@@ -333,9 +333,21 @@ Otherwise open a new Command Prompt window and use the command:
 
 The Node will begin running. 
 
-There are three ways to check that the node is running correctly. Firstly go to `C:\Users\YourUserNameHere\.catalyst\DFS\blocks `. In this folder you should see new files being. this is ledger being downloaded. 
 
-Secondly go to:
+There are three ways to check that the node is running correctly.
+
+Firstly and probably the easiest is by going to the Catalyst Node Dashboard found here: 
+
+[Catalyst Node Dashboard](http://catalystexplorer.z33.web.core.windows.net/dashboard/#/)
+
+You can identify your node using the public key that you made a note of in step 7A. You should see on this dashboard that your node is online! 
+
+![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-41.png)
+
+
+Secondly you can go to `C:\Users\YourUserNameHere\.catalyst\DFS\blocks `. In this folder you should see new files being. this is ledger being downloaded. 
+
+Finally you can go to:
 
 [Catalyst Block Explorer](http://catalystexplorer.z33.web.core.windows.net/?network=local) 
 
@@ -344,13 +356,5 @@ Click Network:
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-40.png)
 
 You should be able to see your node syncing. 
-
-The final way to confirm that your node is connected and probably the easiest is by going to the Catalyst Node Dashboard found here: 
-
-[Catalyst Node Dashboard](http://catalystexplorer.z33.web.core.windows.net/dashboard/#/)
-
-You can identify your node using the public key that you made a note of in step 7A. You should see on this dashboard that your node is online! 
-
-![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-41.png)
 
 If you have any issues with any of these steps please contact us by making an issue here: [Issues](https://github.com/catalyst-network/Catalyst/issues) and one of our team members or members of the community will be very happy to assist you. 
