@@ -12,7 +12,7 @@ If the answers can not be found there then feel free to add a new issue to the r
 
 ## Step 1: Software installation. 
 
-To begin this process there are three pieces of software that must be installed these are:
+To begin this process there are three pieces of software that must be installed. These are:
 
 * .Net Framework
 * Rust 
@@ -20,23 +20,23 @@ To begin this process there are three pieces of software that must be installed 
 
 We will go through these in turn.
 
-Firstly however we must explain some of the tools we will be using to install the pieces of software. The main components of all three software will be installed like any other software. 
+Firstly however we must explain some of the tools we will be using to install the pieces of software.
 
-Some elements of this guide will require the use of the Command Prompt, this come pre-installed on all Windows distributions. You can find command prompt by using the search bar generally found at the bottom of your screen. 
+Some elements of this guide will require the use of the Command Prompt, this comes pre-installed on all Windows distributions. You can find command prompt by using the search bar which is generally found at the bottom of your screen. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-16.png) 
 
-Once opened the window should look like this:
+Once opened, the window should look like this:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-28.png) 
 
 ### Step 1A: Installing .Net
 
-.Net is installed through the link:
+.Net is installed via the link:
 
 [.Net Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.201-windows-x64-installer).
 
-This link should automatically download the SDK needed. If it does not please click the link in the below photo. 
+Clicking this link should automatically download the SDK needed. If it does not please click the link as shown in the below photo. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-1.png)
 
