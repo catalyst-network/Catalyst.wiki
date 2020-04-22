@@ -174,11 +174,11 @@ Press enter, then use:
 
 `rustup default nightly`
 
-This will update the Rust settings. We can now check that we have installed everything correctly. We run each of the following commands in turn.
+Press enter again and this will update the Rust settings. We can now check that we have installed everything correctly. We run each of the following commands in turn.
 
-* Git - `git --version`
-* Rust - `rust --version`
-* .Net - `dotnet --version`
+`git --version`
+`rust --version`
+`dotnet --version`
 
 This will give us an input that looks like: 
 
