@@ -62,7 +62,7 @@ Then you must select the option displayed below.
 
 [Rust Download for Windows](https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
 
-This should automatically begin the download of rust. If this does not work, use the link shown here: 
+This should automatically begin the download of Rust. If this does not work, use the link shown here: 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-5.png)
 
@@ -114,7 +114,7 @@ Follow the links pressing next and accept the End-User License agreement. You wi
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-13.png)
 
-The installer will ask about Service configuration, leave as default as seen in the below image. 
+The installer will ask about Service configuration, leave this as default as seen in the below image. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-14.png)
 
@@ -122,7 +122,7 @@ At the next step the installer will ask if you wish to install MongoDB compass, 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-15.png) 
 
-On the final box select install, at this point the app may request permissions you must allow these to complete the download. This download may take a while. 
+On the final box select install, at this point the installer may request permissions you must allow these to complete the download. This download may take a while. 
 
 ### Step 1D: Installing Git
 
@@ -130,7 +130,7 @@ Start by downloading the git installer using the following link:
 
 [git Installer](https://git-scm.com/download/win)
 
-The download should automatically start if it does not click the link in the image below. 
+The download should automatically start. If it does not click the link in the image below. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-17.png) 
 
@@ -158,23 +158,23 @@ Use the settings in the following images (most are default settings):
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-27.png) 
 
-Git is now installed on your PC
+Git is now installed on your PC!
 
 ### Step 2: Checking and updating installations. 
 
-We must now change some of the settings manually within the applications that we have installed. Furthermore, we'll show steps on how to check that the software has been installed correctly. 
+We must now change some of the settings manually within the applications that we have installed. We'll also show  how to check that the software has been installed correctly. 
 
-All of this step will take place using the command prompt, getting access to this is described at the top of the page. 
+All of this next step will take place using the command prompt, accessing this is described at the top of the page. 
 
-Firstly we wish to update the settings for Rust that we installed earlier this requires two commands, the first is: 
+Firstly we wish to update the settings for Rust. This requires two commands, the first is: 
 
 `rustup toolchain install nightly`
 
-Then click enter, then use: 
+Press enter, then use: 
 
 `rustup default nightly`
 
-This will update the rust settings. We can now check that we have installed everything correctly. We run each of the following commands in turn.
+This will update the Rust settings. We can now check that we have installed everything correctly. We run each of the following commands in turn.
 
 * Git - `git --version`
 * Rust - `rust --version`
