@@ -206,11 +206,11 @@ Catalyst relies on some external submodules that are built into the project, the
 
 ### Step 5: Build the Catalyst solution 
 
-We can now move into `src` file in the Catalyst repository, this is where the source code for the project is held. We do this by entering 
+We can now move into `src` file in the Catalyst repository, this is where the source code for the project is held. We do this in the Command Prompt by entering:
 
 `cd src` 
 
-on the Command Prompt. Now we can build the solution by running the command
+Now we can build the solution by running the command:
 
 `dotnet build Catalyst.sln` 
 
@@ -220,27 +220,36 @@ The final lines of the output should look like:
 
 ### Step 6: Set Node Passwords 
 
-Now we can run the node for the first time. During this process we must set 3 passwords for the node:
+Now we can run the node for the first time! During this process we must set three passwords for the node:
 
 * Node Password 
 * IPFS Password 
 * SSL Certificate Password
 
-First we must change directory again, this time using `cd Catalyst.Node.POA.CE` from the command prompt. Then we use the command `dotnet run`. We will first be asked to create the node password as shown below. 
+First we must change directory again, this time entering the command: 
+
+`cd Catalyst.Node.POA.CE`
+
+To start the node now enter:
+
+`dotnet run`
+ 
+
+You will first be asked to create the node password as shown below. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-33.png) 
 
-Enter your desired password and press enter. The console will then ask for you to provide your IPFS password. 
+Enter your desired password and press enter. You will then be asked to set your IPFS password. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-34.png) 
 
-Once again enter your desired password and press enter. Finally it will ask you to type in a password for your certificate.
+Once again enter your desired password and press enter. Finally you will be asked to set a password for your SSL certificate.
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-35.png) 
 
-Type in the password you want to set it too and press enter. 
+Type in the password you want to set it to and press enter. 
 
-The node will now begin to run, however we want to stop it. This is done by pressing `ctrl + c`
+The node will now begin to run, however we want to stop it so that we can configure it. This is done by pressing `ctrl + c`
 
 ### Step 7: Setup Peer ID
 
@@ -254,7 +263,7 @@ For this we will require three elements these are:
 
 #### Step 7A: Finding the Public Key
 
-To find the Public Key we must access the .catalyst folder that is created when we run a node for the first time. On Windows generally the file path that it is stored in is `C:\Users\YourUserNameHere\.catalyst `. 
+To find the Public Key we must access the folder that was created when we ran the node for the first time. On Windows generally the file path that it is stored in is `C:\Users\YourUserNameHere\.catalyst `. 
 
 Once within this folder, we must retrieve the log file from the first time we ran the node. This file is indicated below. 
 
