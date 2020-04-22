@@ -194,19 +194,27 @@ The output should look like:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-30.png) 
 
-This means that the repository has been downloaded successfully
+This means that the repository has been downloaded successfully.
 
 ### Step 4: Update the Repository Sub-Modules
 
 We can now enter the Catalyst repository, this is done with the command `cd Catalyst`
 
-Catalyst relies on some external submodules that are built into the project, these must be updated and downloaded also, this is done using the command `git submodule update --init --recursive --force`. The output of which should look like. 
+Catalyst relies on some external submodules that are built into the project, these must be updated and downloaded also, this is done using the command `git submodule update --init --recursive --force`. The output of this should look like the image below: 
  
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-31.png) 
 
 ### Step 5: Build the Catalyst solution 
 
-We can now move into src file in the Catalyst repository, this is where the source code for the project is held. We do this by using `cd src` on the Command Prompt. Now we can build the solution, this is done by running the command `dotnet build Catalyst.sln`. The final lines of the output should look like:
+We can now move into `src` file in the Catalyst repository, this is where the source code for the project is held. We do this by entering 
+
+`cd src` 
+
+on the Command Prompt. Now we can build the solution by running the command
+
+`dotnet build Catalyst.sln` 
+
+The final lines of the output should look like:
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-32.png) 
 
@@ -218,7 +226,7 @@ Now we can run the node for the first time. During this process we must set 3 pa
 * IPFS Password 
 * SSL Certificate Password
 
-First we must change directory again, this time using `cd Catalyst.Node.POA.CE` from the command prompt. Then we use the command `dotnet run`. We will fist be asked to create the node password as below. 
+First we must change directory again, this time using `cd Catalyst.Node.POA.CE` from the command prompt. Then we use the command `dotnet run`. We will first be asked to create the node password as shown below. 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-33.png) 
 
