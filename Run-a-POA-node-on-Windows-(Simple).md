@@ -60,9 +60,7 @@ Then you must select the option displayed below.
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-4.png)
 
-[Rust Download for Windows](https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
-
-This should automatically begin the download of Rust. If this does not work, use the link shown here: 
+This should automatically begin the download of Visual Studio. If this does not work, use the link shown here: 
 
 ![alt text](https://github.com/catalyst-network/Catalyst/blob/add-images-wiki/docs/instruction-img/img-5.png)
 
@@ -73,6 +71,8 @@ Run the installer once it has downloaded. Several options should be available fo
 After this option is checked press install. This installation may take a while. Once it is complete you will be required to restart your PC.  
 
 The download for Rust can be found at the link: 
+
+[Rust Download for Windows](https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-msvc/rustup-init.exe)
 
 [Install Rust](https://www.rust-lang.org/tools/install)
 
