@@ -83,21 +83,15 @@ Navigate to the `src` folder:
 `cd src`
 
 
-
 In the `src` folder build the solution:
 
 `dotnet build Catalyst.sln`
 
 #### 7. Run the node 
 
-To run the node change to: 
+To run the node use the command: 
 
-`cd Catalyst.Node.POA.CE`
-
-Then use the command 
-
-`dotnet run`
-
+`dotnet run --project Catalyst.Node.POA.CE`
 
 
 ## Configuring a Catalyst POA node
