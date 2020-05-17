@@ -161,7 +161,15 @@ Replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP a
 
 #### 7. Port forward if you are behind NAT. 
 
-If your internal and external IP Addresses in step 5 were different then you are behind NAT. To port forward you will have to log into your router with administrator passwords found generally on the router.
+If your internal and external IP Addresses in step 5 were different then you are behind NAT. 
+
+There are steps that you can follow which will allow us to forward the ports for you automatically. This will only work with compatible routers. To try this run:
+
+`dotnet run --project ../Catalyst.Modules.UPnP --filepath ~/.catalyst/devnet.json`
+
+This will run a program which will attempt to configure your ports, it will provide feedback on whether this was successful or not.
+
+If the above is unsuccessful will you will have to log into your router with administrator passwords. These can generally be found on the router.
 
 Some common default IP addresses for router login are:
 
