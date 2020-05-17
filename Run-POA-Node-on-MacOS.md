@@ -89,9 +89,13 @@ In the `src` folder build the solution:
 
 #### 7. Run the node 
 
-To run the node use the command: 
+To run the node change to:
 
-`dotnet run --project Catalyst.Node.POA.CE`
+cd Catalyst.Node.POA.CE
+
+Then use the command
+
+dotnet run
 
 
 ## Configuring a Catalyst POA node
@@ -147,7 +151,16 @@ Once these three passwords have been set you must stop the node running this is 
 
 #### 6. Edit `devnet.json` and replace the Peer `BindAddress` and the RCP `BindAddress` with your internal IP address found using the command `ipcconfig` on Windows and `ifconfig` on Unix (MacOS / Linux) using IPV4. Then replace the Peer `PublicIpAddress` with your external ip address from Step 3 and replace the public key with your public key from Step 2.
 
-#### 7. Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT. To port forward you will have to log into your router with administrator passwords found generally on the router.
+#### 7. Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT. 
+
+There are steps that you can follow which will allow us to forward the ports for you automatically. This will only work with compatible routers.
+To try this run:
+
+`dotnet run --project ../Catalyst.Modules.UPnP --filepath ~/.catalyst/devnet.json`
+
+This will run a program which will attempt to configure your ports, it will provide feedback on whether this was successful or not. 
+
+If the above is unsuccessful will you will have to log into your router with administrator passwords. These can generally be found on the router.
 
 Some common default IP addresses for router login are:
 
