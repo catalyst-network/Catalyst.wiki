@@ -91,12 +91,11 @@ In the `src` folder build the solution:
 
 To run the node change to:
 
-cd Catalyst.Node.POA.CE
+`cd Catalyst.Node.POA.CE`
 
 Then use the command
 
-dotnet run
-
+`dotnet run`
 
 ## Configuring a Catalyst POA node
 
