@@ -1,12 +1,18 @@
-** Running Catalyst in a Docker Container 
+# Running Catalyst in a Docker Container 
 
-*** Step 1 - Install Docker 
+## Step 1 - Install Docker 
 
-*** Step 2 - Pull the Catalyst Docker Image 
+## Step 2 - Pull the Catalyst Docker Image
 
-*** Step 3 - Create docker-compose file
+Use the command `docker pull atlascity/catalyst` to get the docker image for Catalyst
 
-`version: "3"
+## Step 3 - Create docker-compose file
+
+Within a text editor (notepad, notepad++ etc) copy and past the following code and save as docker-compose.yml
+
+```
+
+version: "3"
 
 services:
    
@@ -35,4 +41,11 @@ services:
       - 5005:5005
     environment: 
       - db:27017
-   `
+```
+
+## Step 4 - Run the Docker Container
+
+Use the command `docker-compose run --use-aliases --service-ports app`
+
+This will begin a bash shell within the directory Catalyst
+
