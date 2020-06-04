@@ -75,9 +75,10 @@ NOTE: at this stage you will be required to input information, one of the fields
 
 NOTE: At this stage you will be asked to create a password. Ensure that you know this password as it will be needed in the next step. 
 
-Step 5C - Getting your public key
+### Step 5C - Getting your public key
 
 Use the command `cd ../../Catalyst/src/Catalyst.Node.POA.CE` and then `dotnet run`. You will be asked to create two passwords, one for the node and one for IPFS, create and remember these two passwords. You will then be asked to provide the password for your Self Signed Certificate from step 5B. The node will begin running. 
+
 
 
 
