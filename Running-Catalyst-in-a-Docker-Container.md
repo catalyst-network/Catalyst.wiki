@@ -45,6 +45,8 @@ services:
       - db:27017
 ```
 
+For ease of use create this file in your root directory in a new folder. Then in command console use the command `cd NameOfNewFolder`
+
 ## Step 4 - Run the Docker Container
 
 Use the command `docker-compose run --use-aliases --service-ports app`
