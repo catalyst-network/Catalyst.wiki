@@ -55,9 +55,14 @@ This will begin a bash shell within the directory Catalyst
 
 ### Step 5A - create .catalyst folder 
 
+First use the command `mkdir -p /data/db` and then the command `mongod &` to have mongodb running in the background.
+
+
 Use the command `cd Catalyst.Node.POA.CE` then use the command `dotnet run`
 
 This will then run the project creating the .catalyst folder, it will also ask you to set your passwords this is not necessary at this point. Press `ctrl + c` on your keyboard to exit this process. 
+
+
 
 ### Step 5B - Adding the Self Signed Certificate
 
@@ -77,9 +82,30 @@ NOTE: At this stage you will be asked to create a password. Ensure that you know
 
 ### Step 5C - Getting your public key
 
-Use the command `cd ../../Catalyst/src/Catalyst.Node.POA.CE` and then `dotnet run`. You will be asked to create two passwords, one for the node and one for IPFS, create and remember these two passwords. You will then be asked to provide the password for your Self Signed Certificate from step 5B. The node will begin running. 
+Use the command `cd ../../Catalyst/src/Catalyst.Node.POA.CE` and then `dotnet run`. You will be asked to create two passwords, one for the node and one for IPFS, create and remember these two passwords. You will then be asked to provide the password for your Self Signed Certificate from step 5B. The node will begin running. Once again press ctrl + c on the keyboard and use the search function to search for the phrase `using PublicKey`. This should show a phrase like `using PublicKey: 3edzejbuvme3ed4wqr5pp23if7rguoy7yddlcy3whijywzvo7lfq`. Copy and note down the series of letter and numbers. 
 
+### Step 5D - Getting your external IP address
 
+Use the command `dig +short myip.opendns.com @resolver1.opendns.com` and take note of the IP address shown. 
+
+### Step 5E - Getting your internal IP address 
+
+Use the command `ip addr show` take note of the IPv4 address displayed. 
+
+### Step 5F - Editing the devnet.json file.
+
+Use the command 'cd ../../../root/.catalyst' then use the command `nano devnet.json`. This will allow you to edit the file. there are four fields to change, in order on the page they are: 
+
+- Under peer change the "PublicKey": aaaaaaaaaaaaaaaaaaaaaaaaaaaaa to your own public key from step 5C
+- Under peer change the "BindAddress": to your internal IP address from step 5E
+- Under peer change the "PublicIpAddress": to your external IP address from step 5D 
+- Under RPC change the "BindAddress": to your internal IP address from step 5E
+
+Use ctrl + x to exit and save the file. 
+
+## Step 6 - Run the Node 
+
+Using the command `cd ../../Catalyst/src/Catalyst.Node.POA.CE` return to the Catalyst.Node.POA.CE folder use the command `dotnet run` to begin the node and input your passwords for your node, IPFS and keystore. The node will now be running and visible on [Catalyst Node Dashboard](http://catalystexplorer.z33.web.core.windows.net/dashboard/#/)
 
 
 
