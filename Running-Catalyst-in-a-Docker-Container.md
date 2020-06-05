@@ -103,7 +103,32 @@ Use the command 'cd ../../../root/.catalyst' then use the command `nano devnet.j
 
 Use ctrl + x to exit and save the file. 
 
-## Step 6 - Run the Node 
+## Step 6 - Port forward
+
+If the ports on your computer are already being forwarded then you can skip this step as the docker container should replicate your port mapping. 
+
+Port forward if you are behind NAT. If your internal and external IP Addresses in step 5 were different then you are behind NAT.
+
+There are steps that you can follow which will allow us to forward the ports for you automatically. This will only work with compatible routers.
+To try this run:
+
+`dotnet run --project ../Catalyst.Modules.UPnP --filepath ~/.catalyst/devnet.json`
+
+This will run a program which will attempt to configure your ports, it will provide feedback on whether this was successful or not. 
+
+If the above is unsuccessful will you will have to log into your router with administrator passwords. These can generally be found on the router.
+
+Some common default IP addresses for router login are:
+
+- BT - `192.168.1.254`
+- TalkTalk - `192.168.1.1`
+- EE - `192.168.1.1`
+- Virgin - `192.168.0.1`
+- Sky - `192.168.0.1`
+
+The port forwards that will need to be set up are as follows : 42076(udp) 42066(tcp) 4001(tcp) / API: 5005(tcp). Here is a guide on how to port forward [Port Forward](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide/).
+
+## Step 7 - Run the Node 
 
 Using the command `cd ../../Catalyst/src/Catalyst.Node.POA.CE` return to the Catalyst.Node.POA.CE folder use the command `dotnet run` to begin the node and input your passwords for your node, IPFS and keystore. The node will now be running and visible on [Catalyst Node Dashboard](http://catalystexplorer.z33.web.core.windows.net/dashboard/#/)
 
