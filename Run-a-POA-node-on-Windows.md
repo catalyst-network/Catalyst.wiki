@@ -16,30 +16,10 @@ If you don't have .Net Core installed you can follow the instructions for your p
 
 - [Windows](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.201-windows-x64-installer)
 
-#### 2. Install the Rust Toolchain
-
-Catalyst.Core uses our native [Rust BulletProof library](https://github.com/catalyst-network/Cryptography.FFI.Rust). In order to be able to build the solution, you will need to ensure that the [Rust](https://www.rust-lang.org/) toolchain is correctly installed on you machine.
-
-##### Windows environments
-If you have not done so before, download and install the Microsoft Visual C++ Build Tools 2019 from https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019. Alternatively, if you are using Visual Studio, you should be able to modify your existing installation to add this feature.
-
-Go to https://www.rust-lang.org/tools/install, then download and execute `rustup-init.exe`
-
-#### Then
-
-Nightly mode must now be installed and enabled by: 
-
-`rustup toolchain install nightly`
-
-and then:
-
-`rustup default nightly`
-
-
-#### 3. Install MongoDB
+#### 2. Install MongoDB
 Instructions to install MongoDB can be found [here](https://docs.mongodb.com/manual/administration/install-community/) for each operating system. 
 
-#### 4. Clone the repository
+#### 3. Clone the repository
 
 To clone the repository it is assumed you have Git installed.
 If you do not, then follow the [Git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
@@ -66,8 +46,7 @@ Install the dependencies using the command:
 `git submodule update --init --recursive --force`
 
 
-
-#### 5. Build the solution
+#### 4. Build the solution
 
 Navigate to the `src` folder:
 
@@ -77,7 +56,7 @@ In the `src` folder build the solution:
 
 `dotnet build Catalyst.sln`
 
-#### 6. Run the node 
+#### 5. Run the node 
 
 To run the node change to:
 
@@ -92,7 +71,6 @@ You must now move on to configurifng your node as described below.
 ## Configuring a Catalyst POA node
 
 ### Currently on the POA network the catalyst peer ID and DFS peer ID are seperate. This will be changed soon however currently the node must be configured as follows: 
-
 
 
 1. If this is the first time that you have ran the node then you will be asked to create three passwords:
