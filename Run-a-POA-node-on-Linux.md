@@ -15,51 +15,26 @@ If you don't have .Net Core installed you can follow the Linux install instructi
 
 - [Linux .Net Install](https://dotnet.microsoft.com/download?initial-os=linux)
 
-#### 2. Install the Rust Toolchain
 
-Catalyst.Core uses our native [Rust BulletProof library](https://github.com/catalyst-network/Cryptography.FFI.Rust). In order to be able to build the solution, you will need to ensure that the [Rust](https://www.rust-lang.org/) toolchain is correctly installed on you machine.
-
-##### Unix environments
-
-Download and install `msbuild prebuild tasks` from [Rust](https://www.rust-lang.org/). MsBuild will then compile the Bulletproof library when you try to build the project.
-
-Then, make sure you install Rust using the rustup tool:
-
-`curl https://sh.rustup.rs -sSf | sh`
-
-If `rustc --version` fails, restart your console to ensure changes to `PATH` have taken effect.
-
-Refer to the Rust cryptography library [repository](https://github.com/catalyst-network/Catalyst-rs) for docs. If you have issues with this part of the installation, please raise them there.
-
-#### Then
-
-Nightly mode must now be installed and enabled by: 
-
-`rustup toolchain install nightly`
-
-and then:
-
-`rustup default nightly`
-
-#### 3. Install Snappy for rocksdb
+#### 2. Install Snappy for rocksdb
 Snappy must be installed for Linux in order to run rocksDB this is done using:
 
 `sudo apt-get install libsnappy-dev`
 
 
 
-#### 4. Create a self signed certificate
+#### 3. Create a self signed certificate
 
 On Linux, you need to create a Self Signed Certificate the instructions for which are found here:
 
 [Create a Self Signed Certificate](https://github.com/catalyst-network/Catalyst.Node/wiki/Create-a-Self-Signed-Certificate)
 
-#### 5. Install MongoDB
+#### 4. Install MongoDB
 Instructions to install MongoDB can be found [here](https://docs.mongodb.com/manual/administration/install-on-linux/). 
 
 There is a list of the various Linux distributions, you must select the one appropriate for you. 
 
-#### 6. Clone the repository
+#### 5. Clone the repository
 
 To clone the repository it is assumed you have Git installed.
 
@@ -80,7 +55,7 @@ Install the dependencies using the command:
 
 
 
-#### 7. Build the solution
+#### 6. Build the solution
 
 Navigate to the `src` folder:
 
