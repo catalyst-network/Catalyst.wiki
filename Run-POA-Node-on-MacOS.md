@@ -14,32 +14,8 @@ If you don't have .Net Core installed you can follow the instructions below.
 
 - [macOS](https://dotnet.microsoft.com/download?initial-os=macos)
 
-#### 2. Install the Rust Toolchain
 
-In order to be able to build the solution, you will need to ensure that the [Rust](https://www.rust-lang.org/) toolchain is correctly installed on you machine.
-
-
-Download and install `msbuild prebuild tasks` from [Rust](https://www.rust-lang.org/). MsBuild will then compile the Bulletproof library when you try to build the project.
-
-Then, make sure you install Rust using the rustup tool:
-
-`curl https://sh.rustup.rs -sSf | sh`
-
-If `rustc --version` fails, restart your console to ensure changes to `PATH` have taken effect.
-
-Refer to the Rust cryptography library [repository](https://github.com/catalyst-network/Catalyst-rs) for docs. If you have issues with this part of the installation, please raise them there.
-
-#### Then
-
-Nightly mode must now be installed and enabled by: 
-
-`rustup toolchain install nightly`
-
-and then:
-
-`rustup default nightly`
-
-#### 3. Install Snappy for rocksdb
+#### 2. Install Snappy for rocksdb
 Snappy must be installed for MacOS opperating sytems 
 
 
@@ -52,10 +28,10 @@ Then:
 
 
 
-#### 4. Install MongoDB
+#### 3. Install MongoDB
 Instructions to install MongoDB can be found [here](https://docs.mongodb.com/manual/administration/install-community/) for each operating system. 
 
-#### 5. Clone the repository
+#### 4. Clone the repository
 
 To clone the repository it is assumed you have Git installed.
 If you do not, then follow the [Git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
@@ -76,7 +52,7 @@ Install the dependencies using the command:
 
 
 
-#### 6. Build the solution
+#### 5. Build the solution
 
 Navigate to the `src` folder:
 
@@ -87,7 +63,7 @@ In the `src` folder build the solution:
 
 `dotnet build Catalyst.sln`
 
-#### 7. Run the node 
+#### 6. Run the node 
 
 To run the node change to:
 
