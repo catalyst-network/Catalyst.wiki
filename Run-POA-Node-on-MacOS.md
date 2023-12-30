@@ -8,7 +8,7 @@ If the answers can not be found there then feel free to add a new issue to the r
 
 #### 1. Install .Net
 
-Catalyst.Node works with .Net Core v3.1. You'll need to have the .Net SDK installed. 
+Catalyst.Node works with .Net 8. You'll need to have the .Net SDK installed. 
 
 If you don't have .Net Core installed you can follow the instructions below.
 
